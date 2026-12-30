@@ -1,0 +1,20 @@
+HOW TO CHANGE A PICTURE
+1. Name your new picture exactly like the old one (example: home-banner.jpg).
+2. In GitHub, open the images folder, click Add file, Upload files, drop it in, then Commit changes.
+3. Wait a few minutes and refresh the website.
+
+WHICH PICTURE IS WHERE
+logo.png                 Logo (top and bottom of every page)
+home-banner.jpg          Home, top banner
+home-project-1/2/3.jpg   Home, three project cards
+about-banner.jpg         About, top banner
+service-electrical.jpg   Services, Electrical Systems
+service-automation.jpg   Services, Automation and Controls
+service-safety.jpg       Services, Life Safety and Building Systems
+service-industrial.jpg   Services, Industrial Project Services
+project-pharma.jpg       Projects, Pharmaceutical
+project-water.jpg        Projects, Water Treatment
+project-food.jpg         Projects, Food and Beverage
+project-refinery.jpg     Projects, Refinery
+project-commercial.jpg   Projects, Commercial Building
+project-agriculture.jpg  Projects, Agricultural Pumps

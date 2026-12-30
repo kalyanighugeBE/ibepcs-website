@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | IB EPC Solutions</title>
+<link rel="icon" href="images/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== TOP MENU (repeated on every page) ========== -->
+<header><div class="wrap">
+<a class="brand" href="index.html">
+<!-- IMAGE: company logo. To change it, replace images/logo.png -->
+<img src="images/logo.png" alt="IB EPC logo">
+<span><b>IB EPC Solutions</b><small>ENGINEERING · PROCUREMENT · CONSTRUCTION</small></span></a>
+<button class="menu" aria-label="Menu" onclick="document.querySelector('nav').classList.toggle('open')">&#9776;</button>
+<nav><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html" class=on>Contact</a><a class="btn orange" href="contact.html">Get in Touch</a></nav>
+</div></header>
+
+<section class="dark head"><div class="wrap">
+<p class="eye">CONTACT</p><h1>Let's talk about your<br>project.</h1><p class="lead">Whether you're scoping a new installation, upgrading an existing system, or exploring what's possible, we're ready to engage.</p>
+</div></section>
+<section class=""><div class="wrap">
+<div class="contact"><div><i class="rule"></i><h3 class="big">Our office</h3><p>Mega Center, Solapur Road, Magarpatta, Hadapsar,<br>F-604 - 607, Pune, Maharashtra 411028, IN</p><p><a href="mailto:prabhakar.ghuge@ibepcs.com">prabhakar.ghuge@ibepcs.com</a></p><p>+91 9423005123 / +91 7972473896</p><p>Monday – Saturday, 9:00 AM – 6:00 PM IST</p></div><div><i class="rule"></i><h3 class="big">Send an inquiry</h3><p>We typically respond within one business day.</p>
+<form id="f">
+<!-- CONTACT FORM SETUP: get a free key at web3forms.com and paste it between the quotes after value= -->
+<input type="hidden" name="access_key" value="">
+<input type="hidden" name="subject" value="New inquiry from ibepcs.com">
+<label>Full name *<input name="name" placeholder="Your name" required></label>
+<label>Email address *<input type="email" name="email" placeholder="you@company.com" required></label>
+<label>Company<input name="company" placeholder="Your organisation"></label>
+<label>Service of interest<select name="service"><option value="">Select a service</option><option>Electrical Systems</option><option>Automation and Controls</option><option>Life Safety and Building Systems</option><option>Industrial Project Services</option><option>Other</option></select></label>
+<label class="wide">Message *<textarea name="message" rows="5" placeholder="Briefly describe your project or requirement…" required></textarea></label>
+<div class="wide"><button class="btn teal" type="submit">Send inquiry</button> <span id="s" role="status"></span></div>
+</form></div>
+<script>
+// Sends the form. Without a key, it opens the visitor's email app instead.
+const f = document.getElementById('f'), s = document.getElementById('s');
+f.addEventListener('submit', async e => {
+  e.preventDefault();
+  const d = new FormData(f);
+  if (!d.get('access_key')) {
+    const text = ['name','email','company','service','message'].map(k => k + ': ' + d.get(k)).join('\n');
+    location.href = 'mailto:prabhakar.ghuge@ibepcs.com?subject=Website inquiry&body=' + encodeURIComponent(text);
+    return;
+  }
+  s.textContent = 'Sending...';
+  try {
+    const r = await fetch('https://api.web3forms.com/submit', {method: 'POST', body: d});
+    if (!r.ok) throw 0;
+    f.reset(); s.textContent = 'Thank you. Your inquiry has been sent.';
+  } catch (err) { s.textContent = 'Could not send. Please email us instead.'; }
+});
+</script></div>
+</div></section>
+
+
+<!-- ========== FOOTER (repeated on every page) ========== -->
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a class="brand" href="index.html">
+<!-- IMAGE: company logo. To change it, replace images/logo.png -->
+<img src="images/logo.png" alt="IB EPC logo">
+<span><b>IB EPC Solutions</b><small>ENGINEERING · PROCUREMENT · CONSTRUCTION</small></span></a>
+<p>From engineering concepts to commissioned systems, delivering dependable solutions that create lasting value.</p>
+<!-- Put your LinkedIn page address in place of # -->
+<a class="in" href="#" aria-label="LinkedIn">in</a></div>
+<div><h4>SERVICES</h4><a href="services.html">Engineering Services</a><a href="services.html">Procurement</a><a href="services.html">Construction</a></div>
+<div><h4>COMPANY</h4><a href="about.html">About Us</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div>
+<div><h4>CONTACT</h4><a href="mailto:prabhakar.ghuge@ibepcs.com">prabhakar.ghuge@ibepcs.com</a><a href="tel:+919423005123">+91 9423005123</a><a href="https://myibgroup.com">myibgroup.com</a></div>
+</div>
+<div class="base"><span>© 2026 IB EPC Solutions. All rights reserved.</span><span>Engineering · Procurement · Construction</span></div>
+</div></footer>
+</body>
+</html>
