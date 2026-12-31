@@ -4,7 +4,7 @@
 
 // PASTE YOUR PAGE LINKS BETWEEN THE QUOTES
 const LINKEDIN = "https://www.linkedin.com/company/ibepc-solutions/";
-const REDDIT   = "";
+const REDDIT   = "https://www.reddit.com/user/IBEPCSolutionsPvtLtd/";
 
 const LINKEDIN_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3.3 9h3.4v11.5H3.3zM9 9h3.2v1.6c.6-1 1.9-1.9 3.7-1.9 3.4 0 4.1 2.2 4.1 5.1v6.7h-3.4v-6c0-1.4 0-3-1.9-3s-2.2 1.4-2.2 2.9v6.1H9z"/></svg>`;
 const REDDIT_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="14.5" rx="8" ry="5.8"/><path d="m12 8.7 1-5 4.5 1"/><circle cx="19" cy="5" r="1.5"/><circle cx="3.8" cy="11.5" r="1.7"/><circle cx="20.2" cy="11.5" r="1.7"/><path d="M9 17c2 1.3 4 1.3 6 0"/><path d="M9 13.5h.01M15 13.5h.01" stroke-width="2.8"/></svg>`;
