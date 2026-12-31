@@ -1,3 +1,6 @@
+/* FONT: DM Sans, stored in the fonts folder */
+@font-face{font-family:'DM Sans';src:url(fonts/dm-sans.woff2) format('woff2');font-weight:100 1000;font-display:swap}
+@font-face{font-family:'DM Sans';font-style:italic;src:url(fonts/dm-sans-italic.woff2) format('woff2');font-weight:100 1000;font-display:swap}
 /* ===== COLOURS: change them here and the whole site updates ===== */
 :root{--navy:#111E35;--teal:#00A6A6;--orange:#E87535;--grey:#A9B3BE;
 --dark:#0C1528;--mid:#1B2C4A;--box:#172440;--line:#ffffff1f}
@@ -66,7 +69,7 @@ input,select,textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;
 /* footer */
 footer{background:var(--dark);padding:56px 0 24px;font-size:.88rem;border-top:1px solid var(--line)}
 .fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.3fr;gap:30px}
-.fgrid div>a:not(.brand):not(.in){display:block;margin-bottom:8px;overflow-wrap:anywhere}
+.fgrid div>a:not(.brand):not(.social){display:block;margin-bottom:8px;overflow-wrap:anywhere}
 .fgrid p{margin-top:14px}.in{display:inline-block;border:1px solid var(--line);padding:2px 9px;border-radius:4px}
 .base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line);margin-top:36px;padding-top:18px;font-size:.78rem}
 /* phones and small screens */
@@ -78,3 +81,27 @@ footer{background:var(--dark);padding:56px 0 24px;font-size:.88rem;border-top:1p
 .menu{display:block}header .wrap{flex-wrap:wrap;gap:8px}
 header nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:12px;padding:12px 0}
 header nav.open{display:flex}.brand small{font-size:.45rem}}
+
+/* ===== additions ===== */
+body,button,input,select,textarea{font-family:'DM Sans',sans-serif}
+/* COMPANY NAME SIZE: change 1.6rem to make it bigger or smaller */
+.brand b{font-size:1.6rem;font-weight:700;white-space:nowrap}
+.brand small{font-size:.62rem;white-space:nowrap}.brand img{width:54px;height:54px}
+header .wrap{max-width:1280px}header nav{gap:22px;white-space:nowrap}
+.ic{display:inline-block;width:18px;height:18px;flex:none;vertical-align:-3px;margin-right:8px;fill:none;stroke:var(--teal);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.values .ic,.col .ic,.card>.ic{width:28px;height:28px;margin-bottom:10px;display:block}
+.iconline{display:flex;gap:4px;align-items:flex-start}.iconline a,.link{color:var(--teal);overflow-wrap:anywhere}
+.social{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:40px;height:40px;margin:0 10px 10px 0;border:1px solid var(--teal);border-radius:6px;color:var(--teal)}
+.social svg{width:20px;height:20px}.social.named{padding:0 18px;font-weight:600}.social:hover{background:var(--teal);color:var(--navy)}
+.g2{grid-template-columns:1fr 1fr}
+.ticks{list-style:none;margin-bottom:18px;font-size:.9rem}.ticks li::before{content:'✓ ';color:var(--teal)}
+.cols{columns:3}
+.group{margin:40px 0 14px}.group:first-of-type{margin-top:0}
+.anchor{scroll-margin-top:90px}
+.wideimg{display:block;width:100%;height:260px;object-fit:cover;border-radius:6px;margin-bottom:8px}
+.badge{display:inline-block;background:var(--teal);color:var(--navy);font-weight:700;font-size:.75rem;padding:2px 10px;border-radius:3px;margin-bottom:10px}
+.badge.closed{background:var(--grey)}
+.card .btn{margin-top:4px}
+@media(max-width:1180px){.menu{display:block}header .wrap{flex-wrap:wrap;gap:8px}header nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:12px;padding:12px 0}header nav.open{display:flex}}
+@media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr}.cols{columns:1}}
+@media(max-width:480px){.brand b{font-size:1.25rem}.brand small{font-size:.45rem}.brand img{width:42px;height:42px}header .wrap{flex-wrap:nowrap}header nav.open{position:absolute;left:0;top:100%;background:var(--navy);padding:16px 24px}}

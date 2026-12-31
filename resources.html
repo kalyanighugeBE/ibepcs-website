@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Downloads and Resources | IB EPC Solutions</title>
+<link rel="icon" href="images/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="header"></div>
+
+<section class="dark head"><div class="wrap">
+<p class="eye">RESOURCES</p><h1>Downloads &amp; Resources</h1><p class="lead">Presentations and documents created by our team.</p>
+</div></section>
+<section class=""><div class="wrap">
+<div class="grid g3" id="list"></div>
+</div></section>
+
+<div id="footer"></div>
+<script src="site.js"></script>
+<script src="resources-list.js"></script>
+<script>
+document.getElementById("list").innerHTML = RESOURCES.map(r => `<div class="card accent"><h3>${r.title}</h3><p>${r.about || ""}</p><a class="btn teal" href="${r.file}" download>Download ${r.file.split(".").pop().toUpperCase()}</a></div>`).join("") || "<p>Downloads will be added here soon.</p>";
+</script>
+</body>
+</html>

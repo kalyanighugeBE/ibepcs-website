@@ -1,0 +1,6 @@
+PICTURES: upload a new file with the same name into the images folder. Names are in HOW TO CHANGE IMAGES.txt
+LINKEDIN AND REDDIT LINKS: edit the two lines at the top of site.js
+TOP MENU AND FOOTER: site.js
+ADD A DOWNLOAD: upload into resources folder, then edit resources-list.js
+ADD A JOB OR CLOSE ONE: upload into jobs folder, then edit jobs-list.js
+(Keep file names simple: small letters and hyphens, no spaces.)
