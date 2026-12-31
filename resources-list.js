@@ -10,27 +10,27 @@
 */
 const RESOURCES = [
    {
-   title: "Company Presentation",
+   title: "01. Company Presentation",
    about: "Who we are, our capabilities and our approach to engineering delivery",
    file: "resources/Introduction Document.pdf",
    },
     {
-   title: "Electrical Engineering",
+   title: "02. Electrical Engineering",
    about: "Power distribution, electrical systems and turnkey project execution",
    file: "resources/Electrical Systems Capability.pdf",
    },
     {
-   title: "Industrial Automation",
+   title: "03. Industrial Automation",
    about: "Control systems, automation engineering and system integration",
    file: "resources/Automation Capability.pdf",
    },
     {
-   title: "Instrumentation & Process Control",
+   title: "04. Instrumentation & Process Control",
    about: "Field instrumentation, process control and integrated system solutions",
    file: "resources/nstrumentation Control Capability.pdf",
    },
     {
-   title: "Life Safety & Security Systems",
+   title: "05. Life Safety & Security Systems",
    about: "Integrated fire protection, safety and security solutions",
    file: "resources/Life Safety Security Capability.pdf",
    },
